@@ -1,0 +1,48 @@
+
+TUĞBANUR ÇEVİK 
+
+SELECT        stok.store_id, stok.product_id, stok.quantity, magazalar.store_id AS Expr1, magazalar.store_name, magazalar.phone, magazalar.email, magazalar.street, magazalar.city, magazalar.state, magazalar.zip_code
+FROM            stok INNER JOIN
+                         magazalar ON magazalar.store_id = stok.store_id
+
+
+
+
+
+
+SELECT        customer_id, first_name, last_name, phone, email, street, city, state, zip_code
+FROM            musteriler
+WHERE        (customer_id BETWEEN 20 AND 25)
+
+
+SELECT        AVG(customer_id) AS Expr1
+FROM            musteriler
+where (customer_id >1)
+SELECT avg (customer_id) FROM musteriler
+
+SELECT        customer_id, first_name, last_name, phone, email, street, city, state, zip_code
+FROM            musteriler
+WHERE        (customer_id BETWEEN 20 AND 25)
+
+
+SELECT  first_name FROM musteriler
+UNION
+SELECT brand_name FROM markalar
+
+SELECT        customer_id, first_name, last_name, phone, email, street, city, state, zip_code
+FROM            musteriler
+WHERE        (customer_id >SELECT AVG(customer_id) ASExpr1 FROM musreriler AS musteriler
+
+
+SELECT        customer_id, first_name, last_name, phone, email, street, city, state, zip_code
+FROM            musteriler
+WHERE        (customer_id >
+                             (SELECT        AVG(musteriler.customer_id) AS Expr1
+                               FROM            musreriler AS musteriler_1 ))
+
+
+
+
+SELECT        AVG(list_price) AS Expr1
+FROM            urunler
+WHERE        (model_year BETWEEN 2016 AND 2018) AND (list_price < 1000)
